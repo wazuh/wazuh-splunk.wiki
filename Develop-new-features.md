@@ -43,5 +43,5 @@ If you are using private SSH keys, add this to your rsync command:
 Once you have sent the modified files to the Splunk instance you need restart it to apply the App changes:
 
 ```
-{$SPLUNK_PATH}/bin/splunk restart
+# {$SPLUNK_PATH}/bin/splunk restart
 ```
