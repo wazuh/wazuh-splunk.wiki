@@ -4,7 +4,7 @@ In this wiki, you can find useful resources/knowledge about customizing your Waz
 
 - [How to build a custom app package](https://github.com/wazuh/wazuh-splunk/wiki/Building-Wazuh-app-package-for-Splunk-7.2.1)
 
-- [How to develop a new feature for the app]()
+- [How to develop a new feature for the app](https://github.com/wazuh/wazuh-splunk/wiki/Develop-new-features)
 
 Not the answer you are looking for?
 
