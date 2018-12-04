@@ -22,17 +22,17 @@ $ git checkout {$BRANCH}
 3) Compress `SplunkAppForWazuh` directory.
 
 ```
-tar -cf SplunkAppForWazuh.tar SplunkAppForWazuh/
+$ tar -cf SplunkAppForWazuh.tar SplunkAppForWazuh/
 ```
 
 4) Now you have a `.tar` package, you can copy and uncompress them into your `{$}/etc/apps`
 
 ```
-cp {$PACKAGE_PATH}/SplunkAppForWazuh.tar {$SPLUNK_PATH}/etc/apps
-tar -xf {$SPLUNK_PATH}/etc/apps/SplunkAppForWazuh.tar
+# cp {$PACKAGE_PATH}/SplunkAppForWazuh.tar {$SPLUNK_PATH}/etc/apps
+# tar -xf {$SPLUNK_PATH}/etc/apps/SplunkAppForWazuh.tar
 ```
 5) Restart Splunk and the Wazuh App will be loaded.
 
 ```
-{$SPLUNK_PATH}/bin/splunk restart
+# {$SPLUNK_PATH}/bin/splunk restart
 ```
