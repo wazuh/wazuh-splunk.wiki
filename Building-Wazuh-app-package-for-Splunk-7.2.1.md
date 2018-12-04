@@ -1,5 +1,3 @@
-## Building Wazuh app package for Splunk 7.2.1
-
 ### Requeriments
 
 - Git
