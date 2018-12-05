@@ -1,10 +1,10 @@
 ### Requeriments
 
 - Git
-- Some tool to compress the Wazuh App into a `.tar.gz`
+- Some tool for compressing the Wazuh App into a `.tar.gz` package
 
 
-### Get Wazuh App for Splunk
+### Getting the Wazuh App for Splunk
 
 1) Clone the wazuh-splunk repository.
 
@@ -25,13 +25,13 @@ $ git checkout {$BRANCH}
 $ tar -czf SplunkAppForWazuh.tar.gz SplunkAppForWazuh/
 ```
 
-4) Now you have a `.tar.gz` package, you can install the app executing the following commands:
+4) Now you have a `.tar.gz` package, you can install the app by executing the following commands:
 
 ```
 # {$SPLUNK_PATH}/bin/splunk install app {$APP_PATH}/etc/apps/SplunkAppForWazuh.tar.gz
 ```
 
-This step requires your Splunk credentials:
+This step requires admin credentials:
 
 ```
 Splunk username: {$YOUR_USER}
@@ -40,7 +40,7 @@ App '{$SPLUNK_PATH}/etc/apps/SplunkAppForWazuh.tar.gz' installed
 You need to restart the Splunk Server (splunkd) for your changes to take effect.
 ```
 
-5) Finally, you need to restart Splunk and the App will be loaded:
+5) Finally, restart the Splunk service and the app will be ready:
 
 ```
 # {$SPLUNK_PATH}/bin/splunk restart
