@@ -8,6 +8,7 @@ In this wiki, you can find useful resources/knowledge about customizing your Waz
 - [How to build a custom app package](https://github.com/wazuh/wazuh-splunk/wiki/Building-Wazuh-app-package-for-Splunk)
 - [How to develop a new feature for the app](https://github.com/wazuh/wazuh-splunk/wiki/Develop-new-features)
 - [About branches and tags](https://github.com/wazuh/wazuh-splunk/wiki/About-branches-and-tags)
+- [Compatibility](https://github.com/wazuh/wazuh-splunk/wiki/Compatibility)
 
 Not the answer you are looking for?
 
