@@ -183,6 +183,7 @@
 |    4.1.4    |      8.0.6     | <https://packages.wazuh.com/4.x/ui/splunk/wazuh_splunk-4.1.4_8.0.6-1.tar.gz>     |
 |    4.1.4    |      8.0.5     | <https://packages.wazuh.com/4.x/ui/splunk/wazuh_splunk-4.1.4_8.0.5-1.tar.gz>     |
 |    4.1.4    |      8.0.4     | <https://packages.wazuh.com/4.x/ui/splunk/wazuh_splunk-4.1.4_8.0.4-1.tar.gz>     |
+|    3.13.5   |      8.0.4     | <https://packages.wazuh.com/3.x/splunkapp/wazuhapp-splunk-3.13.5_8.0.4.tar.gz>   |
 |    3.13.4   |      8.0.4     | <https://packages.wazuh.com/3.x/splunkapp/wazuhapp-splunk-3.13.4_8.0.4.tar.gz>   |
 |    3.13.3   |      8.0.4     | <https://packages.wazuh.com/3.x/splunkapp/wazuhapp-splunk-3.13.3_8.0.4.tar.gz>   |
 |    3.13.2   |      8.0.4     | <https://packages.wazuh.com/3.x/splunkapp/wazuhapp-splunk-3.13.2_8.0.4.tar.gz>   |
