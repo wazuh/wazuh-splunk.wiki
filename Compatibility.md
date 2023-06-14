@@ -2,6 +2,8 @@
 
 | Wazuh  | Splunk  |                                     Package                                     |
 | :----: | :-----: | :-----------------------------------------------------------------------------: |
+| 4.4.4  | 8.2     | <https://packages.wazuh.com/4.x/ui/splunk/wazuh_splunk-4.4.4_8.2-1.tar.gz>      |
+| 4.4.4  | 8.1     | <https://packages.wazuh.com/4.x/ui/splunk/wazuh_splunk-4.4.4_8.1-1.tar.gz>      |
 | 4.4.3  | 8.2     | <https://packages.wazuh.com/4.x/ui/splunk/wazuh_splunk-4.4.3_8.2-1.tar.gz>      |
 | 4.4.3  | 8.1     | <https://packages.wazuh.com/4.x/ui/splunk/wazuh_splunk-4.4.3_8.1-1.tar.gz>      |
 | 4.4.2  | 8.2     | <https://packages.wazuh.com/4.x/ui/splunk/wazuh_splunk-4.4.2_8.2-1.tar.gz>      |
